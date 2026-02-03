@@ -1,7 +1,7 @@
 from telebot.types import ReplyKeyboardMarkup, KeyboardButton
 from database import init_db, save_user_id, get_all_users
 from deep_translator import GoogleTranslator
-from config import ADMINS, TOKEN
+from chibekhonam.config import ADMINS, TOKEN
 import requests
 import telebot
 import random

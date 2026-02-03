@@ -1,4 +1,4 @@
-from config import DB_PATH
+from chibekhonam.config import DB_PATH
 import sqlite3
 import os
 
